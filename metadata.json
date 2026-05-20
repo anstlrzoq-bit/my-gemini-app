@@ -1,0 +1,5 @@
+{
+  "name": "Reservation Processor AI",
+  "description": "An AI-powered tool to parse hotel reservation emails and format them into a structured summary for daily reports.",
+  "requestFramePermissions": []
+}
